@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hello, I am Jaydaa
 
-<!--
-**Jaydaa-Deghedy/Jaydaa-Deghedy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm pursuing a Bachelor's in Business Intelligence and I am currently focusing on builing a strong foundation in Data Analytics
 
-Here are some ideas to get you started:
+## Currently Learning:
+  - Excel
+  - SQL
+  - Power BI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## My goals:
+  - Data Cleaning
+  - Data Visualization
+  - Data Analysis
+  - Developing Business Solutions
+
+## Future Project(s):
+  - Sales Excel Report
+  - SQL Analysis Project
+  - Power BI Dashboard
+  - Financial Dashboard
+
+## Contact/Connect:
+  LinkedIn: www.linkedin.com/in/jaydaa-deghedy
+  Email: jaydahishamjh@gmail.com
+
+
